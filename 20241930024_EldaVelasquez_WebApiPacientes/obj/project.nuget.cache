@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "n3T/lYYN2EM=",
+  "success": true,
+  "projectFilePath": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gabby\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
+    "C:\\Users\\gabby\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

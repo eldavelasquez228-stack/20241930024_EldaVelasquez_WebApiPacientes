@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\controllers\\pacientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\services\\pacienteappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\services\\pacienteappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\services\\pacientedomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\services\\pacientedomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\models\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|c:\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87872C45-2F4C-1EF3-18D0-E9B8BC4477F8}|20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj|solutionrelative:20241930024_eldavelasquez_webapipacientes\\20241930024_eldavelasquez_webapipacientes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PacienteDomainService.cs",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteDomainService.cs",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteDomainService.cs",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteDomainService.cs",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteDomainService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:39:03.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Paciente.cs",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Models\\Paciente.cs",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\Models\\Paciente.cs",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Models\\Paciente.cs",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\Models\\Paciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:37:36.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20241930024_EldaVelasquez_WebApiPacientes.csproj",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T23:36:40.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Program.cs",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\Program.cs",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Program.cs",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:36:23.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PacienteAppService.cs",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteAppService.cs",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteAppService.cs",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteAppService.cs",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\Services\\PacienteAppService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwBkAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:41:17.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PacientesController.cs",
+              "DocumentMoniker": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Controllers\\PacientesController.cs",
+              "RelativeDocumentMoniker": "20241930024_EldaVelasquez_WebApiPacientes\\Controllers\\PacientesController.cs",
+              "ToolTip": "C:\\20241930024_EldaVelasquez_WebApiPacientes\\20241930024_EldaVelasquez_WebApiPacientes\\Controllers\\PacientesController.cs",
+              "RelativeToolTip": "20241930024_EldaVelasquez_WebApiPacientes\\Controllers\\PacientesController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowC4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:44:31.347Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
